@@ -8,6 +8,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0015-3sum](https://github.com/Sai-Prasad567/DSA-Problems/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Sai-Prasad567/DSA-Problems/tree/master/0016-3sum-closest) |
+| [0088-merge-sorted-array](https://github.com/Sai-Prasad567/DSA-Problems/tree/master/0088-merge-sorted-array) |
 | [0344-reverse-string](https://github.com/Sai-Prasad567/DSA-Problems/tree/master/0344-reverse-string) |
 | [0541-reverse-string-ii](https://github.com/Sai-Prasad567/DSA-Problems/tree/master/0541-reverse-string-ii) |
 ## String
@@ -22,6 +23,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0015-3sum](https://github.com/Sai-Prasad567/DSA-Problems/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Sai-Prasad567/DSA-Problems/tree/master/0016-3sum-closest) |
 | [0049-group-anagrams](https://github.com/Sai-Prasad567/DSA-Problems/tree/master/0049-group-anagrams) |
+| [0088-merge-sorted-array](https://github.com/Sai-Prasad567/DSA-Problems/tree/master/0088-merge-sorted-array) |
 | [0268-missing-number](https://github.com/Sai-Prasad567/DSA-Problems/tree/master/0268-missing-number) |
 | [0940-fruit-into-baskets](https://github.com/Sai-Prasad567/DSA-Problems/tree/master/0940-fruit-into-baskets) |
 ## Sorting
@@ -30,6 +32,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0015-3sum](https://github.com/Sai-Prasad567/DSA-Problems/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Sai-Prasad567/DSA-Problems/tree/master/0016-3sum-closest) |
 | [0049-group-anagrams](https://github.com/Sai-Prasad567/DSA-Problems/tree/master/0049-group-anagrams) |
+| [0088-merge-sorted-array](https://github.com/Sai-Prasad567/DSA-Problems/tree/master/0088-merge-sorted-array) |
 | [0268-missing-number](https://github.com/Sai-Prasad567/DSA-Problems/tree/master/0268-missing-number) |
 ## Hash Table
 |  |
